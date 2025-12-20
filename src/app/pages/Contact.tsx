@@ -114,7 +114,7 @@ export default function ContactUs() {
                 Get in Touch
               </h2>
               <p className="text-xl text-muted-foreground mb-4">
-                 Global Connect LLC
+                  The Global Connect LLC
               </p>
               <p className="text-xl text-muted-foreground mb-8">
                 Have questions about our services? Ready to explore Africa's potential 

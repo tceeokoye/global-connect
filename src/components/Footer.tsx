@@ -164,7 +164,7 @@ export default function Footer(){
 
         <div className="pt-8 border-t border-border text-center text-muted-foreground text-sm">
           <p>
-            &copy; {new Date().getFullYear()} Global Connect LLC. All rights
+            &copy; {new Date().getFullYear()}  The Global Connect LLC. All rights
             reserved.
           </p>
         </div>

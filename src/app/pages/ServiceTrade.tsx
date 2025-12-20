@@ -128,7 +128,7 @@ export default function ServiceTrade() {
                 Solution
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                Global Connect LLC streamlines international trade by bridging
+                 The Global Connect LLC streamlines international trade by bridging
                 trusted suppliers, distributors, and buyers across Africa and
                 global markets. We provide comprehensive trade facilitation
                 services designed to simplify cross-border transactions, reduce

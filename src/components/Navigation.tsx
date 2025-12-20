@@ -52,7 +52,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2">
             <Image src={logo} alt="Global Connect Logo" width={40} height={40} />
-            <span className="font-semibold">Global Connect LLC</span>
+            <span className="font-semibold"> The Global Connect LLC</span>
           </Link>
 
           {/* Desktop Navigation */}

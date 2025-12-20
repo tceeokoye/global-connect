@@ -19,7 +19,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="icon" href="/logo22.png" />
-        <title>Global Connect LLC</title>
+        <title> The Global Connect LLC</title>
       </head>
       <body>
         <QueryClientProvider client={queryClient}>

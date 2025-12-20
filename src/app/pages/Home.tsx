@@ -112,7 +112,7 @@ export default function Home() {
                 Bold Vision. Global Gateway.
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed mb-6">
-                The Global Connect LLC implements transformative strategies for
+                 The Global Connect LLC implements transformative strategies for
                 growth & development in Nigeria, Africa & the Diaspora.
               </p>
               <p className="text-xl text-muted-foreground leading-relaxed">
