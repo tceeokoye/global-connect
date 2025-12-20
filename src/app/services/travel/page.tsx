@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "Travel & Consulate Services |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC’s travel and consulate services. We provide expedited passport & visa services, customs guidance, consolidated shipping, and immigration support to streamline international travel.",
-    url: "https://global-connect-gold.vercel.app/pages/travel",
+    url: "https://www.theglobalconnectllc.com/pages/travel",
     siteName: " The Global Connect LLC",
     images: [
       {

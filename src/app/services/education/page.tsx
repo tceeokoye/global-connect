@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Education & Scholarship Programs |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC's education and scholarship programs. Access university placements, funding opportunities, and support services for students across Africa and the diaspora.",
-    url: "https://global-connect-gold.vercel.app/pages/education",
+    url: "https://www.theglobalconnectllc.com/pages/education",
     siteName: " The Global Connect LLC",
     images: [
       {

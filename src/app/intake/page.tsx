@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "Client Intake |  The Global Connect LLC",
     description:
       "Complete  The Global Connect LLC intake form to take your first step toward partnership, study abroad, career services, or investment opportunities bridging Africa and the global community.",
-    url: "https://global-connect-gold.vercel.app/pages/intake",
+    url: "https://www.theglobalconnectllc.com/pages/intake",
     siteName: " The Global Connect LLC",
     images: [
       {

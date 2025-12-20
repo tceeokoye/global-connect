@@ -53,7 +53,7 @@ export default function ContactUs() {
 
     try {
       const res = await fetch(
-        "https://global-connect-gold.vercel.app/api/contact",
+        "https://www.theglobalconnectllc.com/api/contact",
         {
           method: "POST",
           headers: {

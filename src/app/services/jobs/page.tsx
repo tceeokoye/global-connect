@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "International Job Placement & Career Linkage |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC’s international job placement and career linkage services. We connect talent to verified employers worldwide, providing work sponsorship, candidate verification, and career growth support.",
-    url: "https://global-connect-gold.vercel.app/pages/jobs",
+    url: "https://www.theglobalconnectllc.com/pages/jobs",
     siteName: " The Global Connect LLC",
     images: [
       {

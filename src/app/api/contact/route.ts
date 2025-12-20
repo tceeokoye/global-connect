@@ -2,35 +2,35 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import nodemailer from "nodemailer";
 
-// Allowed origins for CORS
 const allowedOrigins = [
   "http://localhost:3000",
-  "https://global-connect-gold.vercel.app",
+  "https://www.theglobalconnectllc.com",
+  "https://www.theglobalconnectllc.com"
 ];
 
-console.log("GMAIL_USER:", process.env.GMAIL_USER);
-console.log("GMAIL_PASS:", process.env.GMAIL_PASS);
+console.log("USER:", process.env.ZEPTOMAIL_USER);
+console.log("PASS:", process.env.ZEPTOMAIL_PASS);
 
-// Helper to check origin
 function getAllowedOrigin(req: NextRequest) {
   const origin = req.headers.get("origin") || "";
   return allowedOrigins.includes(origin) ? origin : "";
 }
 
-// Helper: send email
 async function sendMail(data: any) {
   const transporter = nodemailer.createTransport({
-    service: "gmail",
+    host: "smtp.zeptomail.com",
+    port: 587, // 465 for SSL
+    secure: false,
     auth: {
-      user: process.env.GMAIL_USER,
-      pass: process.env.GMAIL_PASS,
+      user: process.env.ZEPTOMAIL_USER,
+      pass: process.env.ZEPTOMAIL_PASS,
     },
   });
 
   await transporter.sendMail({
-    from: `"The Global Connect" <${process.env.GMAIL_USER}>`,
-    to: "cconuglobal@gmail.com",
-    replyTo: data.email,
+    from: `"Global Connect" <noreply@theglobalconnectllc.com>`, // sender from verified domain
+    to: " info@theglobalconnectllc.com", // recipient: your custom email
+    replyTo: data.email, // user's email for easy reply
     subject: `Contact Us - ${data.subject}`,
     html: `
       <p><strong>Name:</strong> ${data.name}</p>
@@ -42,10 +42,9 @@ async function sendMail(data: any) {
   });
 }
 
-// POST handler
 export async function POST(req: NextRequest) {
   const origin = getAllowedOrigin(req);
-  
+
   try {
     const data = await req.json();
     await sendMail(data);
@@ -53,7 +52,6 @@ export async function POST(req: NextRequest) {
     const res = new NextResponse(JSON.stringify({ success: true, message: "Email sent!" }), {
       status: 200,
     });
-    // Set CORS headers
     res.headers.set("Access-Control-Allow-Origin", origin || "*");
     res.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
     res.headers.set("Access-Control-Allow-Headers", "Content-Type");
@@ -69,7 +67,6 @@ export async function POST(req: NextRequest) {
   }
 }
 
-// OPTIONS handler for preflight
 export async function OPTIONS(req: NextRequest) {
   const origin = getAllowedOrigin(req);
 

@@ -81,7 +81,7 @@ export default function Intake() {
     if (file) data.append("file", file);
 
     const res = await fetch(
-      "https://global-connect-gold.vercel.app/api/intake",
+      "https://www.theglobalconnectllc.com/api/intake",
       {
         method: "POST",
         body: data,

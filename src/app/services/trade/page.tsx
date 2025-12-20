@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "Trade & Export Services |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC's trade and export services. We simplify international commerce through customs clearance, market sourcing, logistics, and compliance support to enhance cross-border trade efficiency.",
-    url: "https://global-connect-gold.vercel.app/pages/trade",
+    url: "https://www.theglobalconnectllc.com/pages/trade",
     siteName: " The Global Connect LLC",
     images: [
       {

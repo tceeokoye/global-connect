@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Industry Development |  The Global Connect LLC",
     description:
       " The Global Connect LLC connects diaspora professionals and investors to African industry sectors, fostering growth, innovation, and reinvestment in technology, healthcare, entertainment, and more.",
-    url: "https://global-connect-gold.vercel.app/pages/industry",
+    url: "https://www.theglobalconnectllc.com/pages/industry",
     siteName: " The Global Connect LLC",
     images: [
       {

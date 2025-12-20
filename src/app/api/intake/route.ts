@@ -3,11 +3,13 @@ import nodemailer from "nodemailer";
 
 const allowedOrigins = [
   "http://localhost:3000",
-  "https://global-connect-gold.vercel.app",
+  "https://www.theglobalconnectllc.com",
+  "https://www.theglobalconnectllc.com"
 ];
 
-console.log("GMAIL_USER:", process.env.GMAIL_USER);
-console.log("GMAIL_PASS:", process.env.GMAIL_PASS);
+
+console.log("USER:", process.env.ZEPTOMAIL_USER);
+console.log("PASS:", process.env.ZEPTOMAIL_PASS);
 
 // Helper: get allowed origin for CORS
 function getAllowedOrigin(req: NextRequest) {
@@ -21,7 +23,7 @@ export async function POST(req: NextRequest) {
 
   try {
     // ✅ Explicitly cast the result to FormData (TypeScript fix)
-    const formData = (await req.formData()) as unknown as FormData;
+    const formData = ((await req.formData()) as unknown) as FormData;
 
     const name = formData.get("name")?.toString() || "";
     const email = formData.get("email")?.toString() || "";
@@ -33,10 +35,12 @@ export async function POST(req: NextRequest) {
 
     // ✅ Nodemailer transporter
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "smtp.zeptomail.com",
+      port: 587, // 465 for SSL
+      secure: false,
       auth: {
-        user: process.env.GMAIL_USER,
-        pass: process.env.GMAIL_PASS,
+        user: process.env.ZEPTOMAIL_USER,
+        pass: process.env.ZEPTOMAIL_PASS,
       },
     });
 
@@ -53,8 +57,8 @@ export async function POST(req: NextRequest) {
 
     // ✅ Send email
     await transporter.sendMail({
-      from: `"The Global Connect" <${process.env.GMAIL_USER}>`,
-      to: "cconuglobal@gmail.com",
+      from: `"Global Connect" <noreply@theglobalconnectllc.com>`,
+      to: " info@theglobalconnectllc.com",
       replyTo: email,
       subject: `Client Intake Form - ${service || "General Inquiry"}`,
       html: `
@@ -80,16 +84,13 @@ export async function POST(req: NextRequest) {
     response.headers.set("Access-Control-Allow-Headers", "Content-Type");
     return response;
   } catch (err: any) {
-    // ❌ Error response
-    const response = new NextResponse(
-      JSON.stringify({ success: false, message: err.message }),
-      { status: 500 }
-    );
-    if (allowedOrigin)
-      response.headers.set("Access-Control-Allow-Origin", allowedOrigin);
-    response.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
-    response.headers.set("Access-Control-Allow-Headers", "Content-Type");
-    return response;
+    const res = new NextResponse(JSON.stringify({ success: false, message: err.message }), {
+      status: 500,
+    });
+    res.headers.set("Access-Control-Allow-Origin", origin || "*");
+    res.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
+    res.headers.set("Access-Control-Allow-Headers", "Content-Type");
+    return res;
   }
 }
 

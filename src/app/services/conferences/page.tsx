@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Conferences & Professional Training |  The Global Connect LLC",
     description:
       "Join  The Global Connect LLC's international conferences and training programs to strengthen skills, gain certifications, and build networks across industries worldwide.",
-    url: "https://global-connect-gold.vercel.app/pages/conferences",
+    url: "https://www.theglobalconnectllc.com/pages/conferences",
     siteName: " The Global Connect LLC",
     images: [
       {

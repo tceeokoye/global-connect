@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "Our Team |  The Global Connect LLC",
     description:
       "Get to know the leadership and dedicated experts at  The Global Connect LLC — connecting Africa, the diaspora, and global opportunities through innovation, strategy, and collaboration.",
-    url: "https://global-connect-gold.vercel.app/pages/team",
+    url: "https://www.theglobalconnectllc.com/pages/team",
     siteName: " The Global Connect LLC",
     images: [
       {

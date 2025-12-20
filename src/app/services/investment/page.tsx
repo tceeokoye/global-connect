@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Investment, Trade & Collaboration |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC’s investment, trade, and collaboration services. We connect diaspora investors and global partners to African markets, enabling joint ventures, market access, and strategic partnerships.",
-    url: "https://global-connect-gold.vercel.app/pages/investment",
+    url: "https://www.theglobalconnectllc.com/pages/investment",
     siteName: " The Global Connect LLC",
     images: [
       {

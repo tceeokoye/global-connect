@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Immigration & Visa Consulting |  The Global Connect LLC",
     description:
       "Explore  The Global Connect LLC's immigration and visa consulting services. We support students, professionals, investors, and families with visa processing, relocation guidance, and legal compliance.",
-    url: "https://global-connect-gold.vercel.app/pages/immigration",
+    url: "https://www.theglobalconnectllc.com/pages/immigration",
     siteName: " The Global Connect LLC",
     images: [
       {
